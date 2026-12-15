@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moinuddin Momin | Junior QA Analyst</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050506;--ink:#eceae6;--dim:#8b8a88;--gold:#d9a441;--line:rgba(255,255,255,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'Jost','Century Gothic','Segoe UI',sans-serif;font-weight:300;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:1px solid var(--gold);outline-offset:4px}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:22px 5vw;background:linear-gradient(#050506,transparent)}
+nav b{font-weight:200;letter-spacing:.3em;font-size:.85rem}
+nav div{display:flex;gap:28px;font-size:.78rem;letter-spacing:.18em;color:var(--dim)}
+nav div a:hover{color:var(--gold)}
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:0 5vw;overflow:hidden;background:radial-gradient(ellipse 60% 45% at 50% 0%,rgba(255,255,255,.13),transparent 70%),radial-gradient(ellipse at 50% 100%,#14141a,var(--bg) 70%)}
+.hero::before{content:"";position:absolute;top:0;left:50%;width:340px;height:16px;transform:translateX(-50%);background:#dcdcdc;filter:blur(14px);opacity:.7;animation:flick 6s infinite}
+.big{font-weight:200;font-size:clamp(3.4rem,13vw,11rem);line-height:.95;letter-spacing:-.02em;position:relative;z-index:2}
+.big.l1{opacity:0;animation:rise 1.6s .2s forwards}
+.big.l2{text-align:right;opacity:0;animation:rise 1.6s .6s forwards}
+.sub{position:relative;z-index:2;max-width:380px;margin:18px 0 0 auto;text-align:right;color:var(--dim);letter-spacing:.14em;font-size:.82rem;opacity:0;animation:rise 1.6s 1s forwards}
+.name{position:absolute;z-index:2;left:5vw;top:62%;font-size:.8rem;letter-spacing:.3em;color:var(--dim)}
+.name strong{display:block;font-weight:200;font-size:1.5rem;letter-spacing:.12em;color:var(--ink);margin-top:4px}
+.callout{position:absolute;z-index:2;font-size:.72rem;letter-spacing:.2em;color:var(--dim);opacity:0;animation:rise 1.4s 1.4s forwards}
+.callout b{display:block;font-weight:300;color:var(--gold);font-size:1.05rem;letter-spacing:.08em}
+.callout::before{content:"";position:absolute;width:7px;height:7px;border-radius:50%;background:#fff;box-shadow:0 0 12px #fff}
+.callout::after{content:"";position:absolute;height:1px;background:linear-gradient(90deg,rgba(255,255,255,.7),transparent)}
+.c1{left:58%;top:24%;padding-left:60px}.c1::before{left:0;top:2px}.c1::after{left:4px;top:5px;width:50px}
+.c2{left:27%;top:52%;padding-left:60px}.c2::before{left:0;top:2px}.c2::after{left:4px;top:5px;width:50px}
+.badge{position:absolute;z-index:2;right:5vw;top:92px;width:92px;height:92px;border:1px solid var(--line);display:grid;place-items:center;text-align:center;font-size:.62rem;letter-spacing:.2em;color:var(--dim);background:rgba(255,255,255,.03)}
+.badge b{display:block;font-weight:200;font-size:1.8rem;color:var(--ink);letter-spacing:0;line-height:1}
+/* silk */
+.silk{position:absolute;left:0;bottom:0;width:100%;height:42%;z-index:1;pointer-events:none}
+.silk svg{position:absolute;left:0;bottom:0;width:200%;height:100%;animation:drift 18s linear infinite}
+.silk svg.b{animation-duration:28s;animation-direction:reverse;opacity:.6;bottom:-8%}
+.cta{position:absolute;z-index:3;left:50%;bottom:9%;transform:translateX(-50%);width:128px;height:128px;border-radius:50%;display:grid;place-items:center;font-size:.8rem;letter-spacing:.2em;text-align:center;line-height:1.3;background:radial-gradient(circle,#050506 55%,#2a2a2e 70%,#050506 72%);box-shadow:0 0 0 1px rgba(255,255,255,.55),0 0 45px rgba(255,255,255,.28),inset 0 0 28px rgba(255,255,255,.2);transition:.5s}
+.cta::before{content:"";position:absolute;inset:-9px;border-radius:50%;border:1px dashed rgba(255,255,255,.35);animation:spin 20s linear infinite}
+.cta:hover{box-shadow:0 0 0 1px var(--gold),0 0 70px rgba(217,164,65,.45),inset 0 0 28px rgba(217,164,65,.25);color:var(--gold)}
+/* sections */
+section{padding:130px 5vw 40px;max-width:1200px;margin:auto;position:relative}
+h2{font-weight:200;font-size:clamp(2rem,5vw,3.6rem);letter-spacing:.04em;margin-bottom:36px}
+.rule{height:1px;background:linear-gradient(90deg,var(--gold),transparent);width:120px;margin-bottom:40px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.about p{font-size:1.08rem;color:#c9c7c3;max-width:46ch}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.stats div{border-left:1px solid var(--line);padding-left:20px}
+.stats b{display:block;font-weight:200;font-size:2.8rem;color:var(--gold);line-height:1.1}
+.stats span{font-size:.75rem;letter-spacing:.2em;color:var(--dim)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;border-top:1px solid var(--line)}
+.skills div{padding:30px 26px 30px 0;border-bottom:1px solid var(--line);transition:.4s}
+.skills div:hover{padding-left:14px;background:linear-gradient(90deg,rgba(217,164,65,.07),transparent)}
+.skills h3{font-weight:300;font-size:1.25rem;letter-spacing:.1em;margin-bottom:10px}
+.skills p{color:var(--dim);font-size:.95rem}
+.tl{border-left:1px solid var(--line);padding-left:34px;position:relative}
+.tl::before{content:"";position:absolute;left:-4px;top:8px;width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 14px var(--gold)}
+.tl small{color:var(--gold);letter-spacing:.2em;font-size:.75rem}
+.tl h3{font-weight:300;font-size:1.6rem;margin:6px 0 4px}
+.tl>p{color:var(--dim);margin-bottom:18px}
+.tl li{list-style:none;color:#c9c7c3;padding:6px 0}
+.tl li::before{content:"—";color:var(--gold);margin-right:12px}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px}
+.edu div{border-top:1px solid var(--line);padding-top:18px}
+.edu b{display:block;font-weight:200;font-size:2.2rem;color:var(--ink)}
+.edu small{color:var(--gold);letter-spacing:.18em;font-size:.72rem}
+.edu p{color:var(--dim);font-size:.92rem;margin-top:6px}
+.contact{text-align:center;padding-bottom:60px}
+.contact h2{font-size:clamp(2.6rem,9vw,7rem);margin-bottom:30px}
+.contact .links{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 40px;font-size:.95rem;letter-spacing:.08em;color:#c9c7c3}
+.contact .links a{border-bottom:1px solid var(--line);padding-bottom:4px;transition:.3s}
+.contact .links a:hover{color:var(--gold);border-color:var(--gold)}
+footer{text-align:center;color:var(--dim);font-size:.72rem;letter-spacing:.25em;padding:40px 0 50px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity 1.1s,transform 1.1s}
+.rv.in{opacity:1;transform:none}
+@keyframes rise{from{opacity:0;transform:translateY(40px);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+@keyframes drift{to{transform:translateX(-50%)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes flick{0%,100%{opacity:.7}48%{opacity:.7}50%{opacity:.35}52%{opacity:.75}}
+@media(max-width:760px){
+nav div{display:none}
+.about{grid-template-columns:1fr;gap:40px}
+.name{top:57%}.c1{left:8%;top:21%}.c2{display:none}
+.badge{width:74px;height:74px;top:76px}
+.cta{width:104px;height:104px;font-size:.7rem}
+section{padding-top:90px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.big,.sub,.callout{opacity:1}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav><b>M . MOMIN</b><div><a href="#about">ABOUT</a><a href="#skills">SKILLS</a><a href="#experience">EXPERIENCE</a><a href="#education">EDUCATION</a><a href="#certifications">CERTIFICATIONS</a><a href="#contact">CONTACT</a></div></nav>
+
+<header class="hero">
+  <div class="badge"><div><b>6</b>MONTHS<br>QA INTERN</div></div>
+  <h1 class="big l1">Quality</h1>
+  <div class="callout c1">BUGS REPORTED<b>50+</b></div>
+  <div class="name">MOINUDDIN MOMIN<strong>Junior QA Analyst</strong></div>
+  <div class="callout c2">TEST CASES<b>5+</b></div>
+  <h1 class="big l2">Assurance</h1>
+  <p class="sub">MANUAL TESTING, AUTOMATION AND BUG REPORTING FOR SOFTWARE THAT WORKS AS PROMISED.</p>
+  <div class="silk">
+    <svg class="b" viewBox="0 0 2400 300" preserveAspectRatio="none"><defs><linearGradient id="g2" x1="0" x2="1"><stop offset="0" stop-color="#2b2b30"/><stop offset=".5" stop-color="#8d8d95"/><stop offset="1" stop-color="#2b2b30"/></linearGradient></defs><path d="M0 150C150 60 300 60 450 150S750 240 900 150 1050 60 1200 150 1350 240 1500 150 1650 60 1800 150 2100 240 2250 150 2400 150 2400 150V300H0Z" fill="#0b0b0e" stroke="url(#g2)" stroke-width="1.5"/></svg>
+    <svg viewBox="0 0 2400 300" preserveAspectRatio="none"><defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#17171b"/><stop offset=".25" stop-color="#e6e6ea"/><stop offset=".5" stop-color="#17171b"/><stop offset=".75" stop-color="#e6e6ea"/><stop offset="1" stop-color="#17171b"/></linearGradient><linearGradient id="f1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1a1f"/><stop offset="1" stop-color="#050506"/></linearGradient></defs><path d="M0 170C200 90 350 90 600 170S1000 250 1200 170 1400 90 1800 170 2200 250 2400 170V300H0Z" fill="url(#f1)" stroke="url(#g1)" stroke-width="2"/></svg>
+  </div>
+  <a class="cta" href="#contact">GET IN<br>TOUCH</a>
+</header>
+
+<section id="about">
+  <h2 class="rv">About</h2><div class="rule rv"></div>
+  <div class="about rv">
+    <p>QA fresher with six months of hands-on experience in manual testing, test case writing and bug reporting. A solid base in Cypress and Playwright, and backend API testing with Postman. Some projects are on GitHub. Looking for a QA Engineer role to help ship software that holds up.<br><br><span style="color:var(--dim);font-size:.8rem;letter-spacing:.2em">LANGUAGES</span><br>English, Hindi, Gujarati</p>
+    <div class="stats">
+      <div><b>50+</b><span>BUGS REPORTED</span></div>
+      <div><b>5+</b><span>TEST CASES WRITTEN</span></div>
+      <div><b>6</b><span>MONTHS INTERNSHIP</span></div>
+      <div><b>80%</b><span>B.VOC SOFTWARE DEV.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="rv">Skills</h2><div class="rule rv"></div>
+  <div class="skills rv">
+    <div><h3>Testing</h3><p>Manual, Functional, Regression and UI testing, plus clear bug reporting.</p></div>
+    <div><h3>Tools</h3><p>JIRA, Postman, GitHub, VS Code, Excel and Word.</p></div>
+    <div><h3>Automation</h3><p>Cypress, Playwright, Selenium and JavaScript.</p></div>
+    <div><h3>Web</h3><p>HTML, CSS and JavaScript.</p></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2 class="rv">Experience</h2><div class="rule rv"></div>
+  <div class="tl rv">
+    <small>MAY – OCT 2026</small>
+    <h3>Junior QA Analyst (Internship)</h3>
+    <p>Fahm Technologies Pvt. Ltd. · Talentin AI projects</p>
+    <ul>
+      <li>Logged bugs in Excel and in JIRA.</li>
+      <li>Wrote test cases in Microsoft Word.</li>
+      <li>Wrote 5+ test cases and reported 50+ bugs.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="education">
+  <h2 class="rv">Education</h2><div class="rule rv"></div>
+  <div class="edu rv">
+    <div><small>APR 2026</small><b>80.24%</b><p>B.Voc, Software Development<br>CP Patel &amp; FH Shah Commerce College (SPU), Anand</p></div>
+    <div><small>MAR 2023</small><b>80%</b><p>SSC<br>Mohammadi Convent High School, Dholka</p></div>
+    <div><small>MAY 2021</small><b>87%</b><p>HSC<br>Mohammadi Convent High School, Dholka</p></div>
+  </div>
+</section>
+
+<section id="certifications">
+  <h2 class="rv">Certifications</h2><div class="rule rv"></div>
+  <div class="edu rv">
+    <div><small>APR – JUN 2023</small><p style="color:var(--ink);font-size:1.15rem">Certificate in Course on Computers (CCC)<br><span style="color:var(--dim);font-size:.9rem">AIITA (All India Information Technology Abhiyan), Dholka</span></p></div>
+    <div><small>APR – JUN 2023</small><p style="color:var(--ink);font-size:1.15rem">Tally ERP 9 (GST) Accounting Course<br><span style="color:var(--dim);font-size:.9rem">AIITA (All India Information Technology Abhiyan), Dholka</span></p></div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2 class="rv">Let's test it<br>together</h2>
+  <div class="links rv">
+    <a href="mailto:mominmoin840@gmail.com">mominmoin840@gmail.com</a>
+    <a href="tel:+918401120627">+91 84011 20627</a>
+    <a href="https://github.com/Momin850" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/momin-mohammad-moinuddin-ashikhusen-33b3a2365" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  <p class="rv" style="color:var(--dim);margin-top:30px;font-size:.9rem">Dholka, Ahmedabad, Gujarat 382225</p>
+</section>
+<footer>© 2026 MOINUDDIN MOMIN</footer>
+
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
